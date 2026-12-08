@@ -1,0 +1,4 @@
+,errors,minor (same department),major (wrong department),share major (%)
+Logistic Regression,1546,1112,434,28.1
+Random Forest,1261,949,312,24.7
+Neural network (MLP),1098,833,265,24.1

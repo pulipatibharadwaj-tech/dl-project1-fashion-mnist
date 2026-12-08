@@ -1,0 +1,9 @@
+check,expected,observed
+1. Images and labels match,labels match images,✅ passed
+2. No leakage,"0 shared images, nothing fitted",✅ 0 shared images
+3. Initial loss,≈ 2.303,✅ 2.302
+4. Gradients flow,"finite, non-zero in all layers","✅ all layers, 9.0% dead neurons"
+5. Network can learn,loss drops quickly,✅ loss 0.53 → 0.29
+6. Overfit 16 images,≈ 100% accuracy,"✅ 100%, loss 0.0001"
+7. Shuffled labels,≈ 10% validation,✅ 7.6%
+8. Missing scaling detectable,loss far from 2.303,✅ 91.9 vs 2.303

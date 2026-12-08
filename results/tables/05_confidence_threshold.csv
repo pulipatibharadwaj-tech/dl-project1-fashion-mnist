@@ -1,0 +1,16 @@
+model,threshold,automated (%),accuracy automated (%),to human review (%)
+Logistic Regression,0.5,92.7,87.7,7.3
+Logistic Regression,0.7,77.1,93.5,22.9
+Logistic Regression,0.9,56.1,97.6,43.9
+Logistic Regression,0.95,46.6,98.5,53.4
+Logistic Regression,lowest for ≥98% accuracy,50.8,98.2,49.2
+Random Forest,0.5,86.7,93.2,13.3
+Random Forest,0.7,68.4,97.7,31.6
+Random Forest,0.9,45.5,99.4,54.5
+Random Forest,0.95,35.7,99.7,64.3
+Random Forest,lowest for ≥98% accuracy,65.8,98.0,34.2
+Neural network (MLP),0.5,96.7,90.7,3.3
+Neural network (MLP),0.7,85.1,94.9,14.9
+Neural network (MLP),0.9,71.8,97.8,28.2
+Neural network (MLP),0.95,65.3,98.7,34.7
+Neural network (MLP),lowest for ≥98% accuracy,70.6,98.0,29.3

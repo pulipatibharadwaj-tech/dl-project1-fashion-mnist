@@ -1,0 +1,5 @@
+model,val accuracy (%),train time (s)
+Most-frequent class,10.0,0.0
+Nearest average image,69.13,0.45
+Logistic Regression (C=0.1),86.42,24.5
+Random Forest (mean of 3 seeds),88.6,58.09

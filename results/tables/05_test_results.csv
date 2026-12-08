@@ -1,0 +1,4 @@
+model,test accuracy (%),test macro F1 (%),train time (s),predict 10k images (s),ms per image,model size (MB),note
+Logistic Regression,84.54,84.446,24.707,0.015,0.002,0.032,
+Random Forest,87.39,87.259,49.262,0.25,0.025,243.494,3 seeds: 87.53 ± 0.12
+Neural network (MLP),89.02,88.969,59.298,0.546,0.055,2.856,3 seeds: 89.23 ± 0.15

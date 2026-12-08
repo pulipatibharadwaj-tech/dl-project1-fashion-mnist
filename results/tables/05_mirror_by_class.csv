@@ -1,0 +1,11 @@
+,original (%),mirrored (%),most common wrong answer when mirrored
+T-shirt/top,85.7,81.4,Shirt
+Trouser,97.2,91.0,Dress
+Pullover,81.0,77.4,Coat
+Dress,91.7,90.5,Shirt
+Coat,79.4,79.6,Pullover
+Sandal,97.2,39.7,Bag
+Shirt,67.9,68.4,T-shirt/top
+Sneaker,97.1,36.8,Bag
+Bag,98.1,94.8,Shirt
+Ankle boot,94.9,0.0,Bag

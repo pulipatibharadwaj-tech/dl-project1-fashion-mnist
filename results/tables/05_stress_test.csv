@@ -1,0 +1,7 @@
+variant,Logistic Regression,Random Forest,Neural network (MLP)
+original,84.5,87.4,89.0
+darker (×0.6),79.9,84.7,88.5
+noise (σ = 0.1),82.5,77.5,85.6
+shifted 3 px right,31.3,41.2,38.1
+smaller (80%),54.2,51.6,49.5
+mirrored,57.5,65.9,66.0

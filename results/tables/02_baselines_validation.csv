@@ -1,0 +1,9 @@
+model,val accuracy,val macro F1,train time (s),predict time for 10k images (s),model size (MB),note
+Most-frequent class,10.0,1.82,0.0,0.0,0.0,always predicts one category
+Nearest average image,69.13,68.7,0.45,0.05,0.13,closest of the 10 average images
+Logistic Regression (C=0.01),85.79,85.71,15.27,0.01,0.03,linear
+Logistic Regression (C=0.1),86.42,86.36,24.5,0.01,0.03,linear
+Logistic Regression (C=1.0),86.2,86.16,49.68,0.01,0.03,linear
+Random Forest (seed 0),88.76,88.64,78.62,0.26,243.49,200 trees
+Random Forest (seed 1),88.53,88.41,47.44,0.29,243.56,200 trees
+Random Forest (seed 2),88.51,88.4,48.22,0.22,243.61,200 trees
